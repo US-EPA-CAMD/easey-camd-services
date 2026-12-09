@@ -602,77 +602,77 @@
   dependencies:
     "@jridgewell/trace-mapping" "0.3.9"
 
-"@css-inline/css-inline-android-arm-eabi@0.25.0":
-  version "0.25.0"
-  resolved "https://registry.yarnpkg.com/@css-inline/css-inline-android-arm-eabi/-/css-inline-android-arm-eabi-0.25.0.tgz#9c284c76f18814d13553c107e2696593bd821c81"
-  integrity sha512-rQftaXCBBJe/hA0/TwwPav9nNYAJs4eG9H4J2L7Y5bh6xQGfDWNEwl1Fm7dZYIyfKD9eFeZgfCOEIMjZCcpS4Q==
+"@css-inline/css-inline-android-arm-eabi@0.26.0":
+  version "0.26.0"
+  resolved "https://registry.yarnpkg.com/@css-inline/css-inline-android-arm-eabi/-/css-inline-android-arm-eabi-0.26.0.tgz#66b84ebb92bf25cae88d740d54381dbe7c26c9a3"
+  integrity sha512-lTaB+CumGH/9ADDbPP/UfOME9hS8SgM1EwTYN9lTQfGqG1eYrI894JkqTf1onaMZ7HX0WfsE2cFW6fbMq4JjWg==
 
-"@css-inline/css-inline-android-arm64@0.25.0":
-  version "0.25.0"
-  resolved "https://registry.yarnpkg.com/@css-inline/css-inline-android-arm64/-/css-inline-android-arm64-0.25.0.tgz#90d20fe2a06f1f35f61e32035299a3b9e9b280c3"
-  integrity sha512-2XK2TCuddnfxqBUNsaeRyMEe4Nr6zmgUNvLm/8+c5HgwHGczwimdFczfBdsDCDY9NDPjBAmOngvYGkI7uCKMYg==
+"@css-inline/css-inline-android-arm64@0.26.0":
+  version "0.26.0"
+  resolved "https://registry.yarnpkg.com/@css-inline/css-inline-android-arm64/-/css-inline-android-arm64-0.26.0.tgz#7141eb65de7c1a13e0d0a54dc6f693b5d1ad2309"
+  integrity sha512-D1fIgzVT/nLUGKL9kpElB6yzvuv3YimZIMqN+8lkudNpxjHHJzJQWlRc10mrhrOyMOCgLfaOVCudwFDIp/IwWw==
 
-"@css-inline/css-inline-darwin-arm64@0.25.0":
-  version "0.25.0"
-  resolved "https://registry.yarnpkg.com/@css-inline/css-inline-darwin-arm64/-/css-inline-darwin-arm64-0.25.0.tgz#341e412a2e9fdfba5a2330ed1800d53bbfddd7fa"
-  integrity sha512-32QSXTjEb7LLQkBAQEaVq3+OJ99k3CCXkpdlT9nO79gewMrM1uGI/kKUE7cYt+8K6eqD8RWV7+72StnXhRZJuw==
+"@css-inline/css-inline-darwin-arm64@0.26.0":
+  version "0.26.0"
+  resolved "https://registry.yarnpkg.com/@css-inline/css-inline-darwin-arm64/-/css-inline-darwin-arm64-0.26.0.tgz#77c36bfd200511825a7df08b2d45585ce71a77ac"
+  integrity sha512-euDX4Gxl578K7AfANVgGPLcYX8l6CDPOnsYUqOuugJIjrrDQMu+zbUtTNqigqL3USwnM48XsUFjkwDfD3zttOQ==
 
-"@css-inline/css-inline-darwin-x64@0.25.0":
-  version "0.25.0"
-  resolved "https://registry.yarnpkg.com/@css-inline/css-inline-darwin-x64/-/css-inline-darwin-x64-0.25.0.tgz#0eab55d0ac8520e5ab3f4709860b1771e54498c3"
-  integrity sha512-DIpIir/Mwr2463o5u9vzNwDjag9pl5GYqy4v5U4f1N4zcknhTFJ3/KYSFr0T5l983bSk3gE3Urf7JceAmBurww==
+"@css-inline/css-inline-darwin-x64@0.26.0":
+  version "0.26.0"
+  resolved "https://registry.yarnpkg.com/@css-inline/css-inline-darwin-x64/-/css-inline-darwin-x64-0.26.0.tgz#60e6076ee07b9f92a92ceac97c604a7dd561d1f0"
+  integrity sha512-9BDwi2sV+cIq/LwhgrgsIjicPdCvDtBlidqSNx5BjdbuQbbx10zGtJWgqT6udlM8rtxXKQ8pgtu7OVeJMgQ59A==
 
-"@css-inline/css-inline-linux-arm-gnueabihf@0.25.0":
-  version "0.25.0"
-  resolved "https://registry.yarnpkg.com/@css-inline/css-inline-linux-arm-gnueabihf/-/css-inline-linux-arm-gnueabihf-0.25.0.tgz#748d55bb34f3a9dfe416182b3bcdecee4bdbc2ef"
-  integrity sha512-CAF0AUmggjwWz5OrcRTV4LCJciX4B12l5hVMAHdl6TToVkAF79lpfVqpEX3ZTIKRkJBrLBN8V8Zv+sAR3f6Txw==
+"@css-inline/css-inline-linux-arm-gnueabihf@0.26.0":
+  version "0.26.0"
+  resolved "https://registry.yarnpkg.com/@css-inline/css-inline-linux-arm-gnueabihf/-/css-inline-linux-arm-gnueabihf-0.26.0.tgz#088b352687dcec10727068ae21db54bbb49b0628"
+  integrity sha512-YqC2WS7pQWQjt5f6YdpZf+nU5zHj/95Fh6pltDPfY+unLYhg7c/0SfT/3XDcdwGK+5GiOQPDR6qOBqIz9K7WAw==
 
-"@css-inline/css-inline-linux-arm64-gnu@0.25.0":
-  version "0.25.0"
-  resolved "https://registry.yarnpkg.com/@css-inline/css-inline-linux-arm64-gnu/-/css-inline-linux-arm64-gnu-0.25.0.tgz#4d6060b977f9eb75855fb455d7d1559ff0d9d995"
-  integrity sha512-ciSm5ivulVoYtMhAK6AbzOzBy7dZQNZi70kd9QOh8MXNM94oHrqmXLflyTUrS7ASXVW8lkP4AghBn+zfjh2PUA==
+"@css-inline/css-inline-linux-arm64-gnu@0.26.0":
+  version "0.26.0"
+  resolved "https://registry.yarnpkg.com/@css-inline/css-inline-linux-arm64-gnu/-/css-inline-linux-arm64-gnu-0.26.0.tgz#856d7bb374a16eb0da686b685b20219a014738f7"
+  integrity sha512-uDWJp3dpTDFOv0rB7mU+twRUIdHXBQe+ATYpFEUFnYB3q2s3FIq65gIBpR2FMloyzq7kz978KscwfCo5Nr1x4g==
 
-"@css-inline/css-inline-linux-arm64-musl@0.25.0":
-  version "0.25.0"
-  resolved "https://registry.yarnpkg.com/@css-inline/css-inline-linux-arm64-musl/-/css-inline-linux-arm64-musl-0.25.0.tgz#46cd645b24cec6b98d46c871a6b613d2cf993182"
-  integrity sha512-D+4jTZaJ+lXlh6t4/2aAY33lIprLpCiWk8m1U68AJr8stNaPZYB+WbsUW76SnZ+O4ujPNbqEQ4DIfbJCJcvBeQ==
+"@css-inline/css-inline-linux-arm64-musl@0.26.0":
+  version "0.26.0"
+  resolved "https://registry.yarnpkg.com/@css-inline/css-inline-linux-arm64-musl/-/css-inline-linux-arm64-musl-0.26.0.tgz#33cc67eff02a992c4e146b5fecd63b1a021673e0"
+  integrity sha512-VeDTh9wPhaJi48zX6rXVojn12oby2rgn7apyl7zTlSwA10R18dXuKMyOhtrfdnOf1tO6Qc6gW37GkS1VghXzRg==
 
-"@css-inline/css-inline-linux-x64-gnu@0.25.0":
-  version "0.25.0"
-  resolved "https://registry.yarnpkg.com/@css-inline/css-inline-linux-x64-gnu/-/css-inline-linux-x64-gnu-0.25.0.tgz#f1ae419918e6177a0163396a18bfc66f0808df5e"
-  integrity sha512-gOLAYl9/SVHoR4VmlqcQBHuKU0689aDefuZjaDXyH5QlxxK0ZM5om5he0PUGUnxMg7HwevX2VWPGbu9oHPH4tQ==
+"@css-inline/css-inline-linux-x64-gnu@0.26.0":
+  version "0.26.0"
+  resolved "https://registry.yarnpkg.com/@css-inline/css-inline-linux-x64-gnu/-/css-inline-linux-x64-gnu-0.26.0.tgz#05ce4d38b84461bb83c4bd101bf24c8acb0c08a4"
+  integrity sha512-nZa2PBIFTcee8OVELZ5kCB6TXcpwKg2xg/j0/VItDBKRa+QUn0XBj/N8pNMd/rNEYt+ih7WCszvSPMsyKEP4Ow==
 
-"@css-inline/css-inline-linux-x64-musl@0.25.0":
-  version "0.25.0"
-  resolved "https://registry.yarnpkg.com/@css-inline/css-inline-linux-x64-musl/-/css-inline-linux-x64-musl-0.25.0.tgz#c93147a5f8c35a698aeeae7f5dddba85bbf50510"
-  integrity sha512-zVnRhvwMdefrx2BMtCW1XR4oCFjbtmzb9WCWBhab+14x921MYwCCZpqN7rO/6+JqiKep13uwijUFEGMbsF548Q==
+"@css-inline/css-inline-linux-x64-musl@0.26.0":
+  version "0.26.0"
+  resolved "https://registry.yarnpkg.com/@css-inline/css-inline-linux-x64-musl/-/css-inline-linux-x64-musl-0.26.0.tgz#e6888adf50335ade434bb47af7cba069e465606c"
+  integrity sha512-AldkyXuCg9DJ2P9bKZkV886PX+BzU+sW3xhKUR1CpVq0dIzgxUB9KFK6zka4EeLwn9qZYZ118bUVUKyZ5VZucQ==
 
-"@css-inline/css-inline-win32-arm64-msvc@0.25.0":
-  version "0.25.0"
-  resolved "https://registry.yarnpkg.com/@css-inline/css-inline-win32-arm64-msvc/-/css-inline-win32-arm64-msvc-0.25.0.tgz#c315814198e26a1eab1aa4429fe965850cf7d72c"
-  integrity sha512-O9x2Jburse6Z/jyhqudGSJA64xFf1TaX3oER2htClZK0uR9yN5jwrjluW6xwC3zziovfJvUw2HCP7A8IW85Flg==
+"@css-inline/css-inline-win32-arm64-msvc@0.26.0":
+  version "0.26.0"
+  resolved "https://registry.yarnpkg.com/@css-inline/css-inline-win32-arm64-msvc/-/css-inline-win32-arm64-msvc-0.26.0.tgz#dedc9172c2e0a04ad635ec751ba006f1dad3d789"
+  integrity sha512-cS84XrzZDfOFLa0remHgZUquFLlZHabl65TThBkDnXcYV50cs2Hkh8ix7cyt0PC5rLUA3SY2F6eankZoZB9V+A==
 
-"@css-inline/css-inline-win32-x64-msvc@0.25.0":
-  version "0.25.0"
-  resolved "https://registry.yarnpkg.com/@css-inline/css-inline-win32-x64-msvc/-/css-inline-win32-x64-msvc-0.25.0.tgz#a3e8642799f46dbab25299dead5f8cfcfb8fc188"
-  integrity sha512-n/4AMScypGGcNfB+5TGe52SPRSO/AdPx4UKzRy47L6+0tGZBH7SE45ECr5kC38l9YuwaiIwPJdgQfurHC2DB1Q==
+"@css-inline/css-inline-win32-x64-msvc@0.26.0":
+  version "0.26.0"
+  resolved "https://registry.yarnpkg.com/@css-inline/css-inline-win32-x64-msvc/-/css-inline-win32-x64-msvc-0.26.0.tgz#d548959965fae8326b6f08d98829100db4a3ee9e"
+  integrity sha512-lPs1ofPhxCiIA+Fmg4rtnpwuyWqZzOYEuXSEf/Q8x++KgrWX1i8HcW6tBuJjcBXQLGldjPzMRO+9Siv3RrySzg==
 
-"@css-inline/css-inline@^0.25.0":
-  version "0.25.0"
-  resolved "https://registry.yarnpkg.com/@css-inline/css-inline/-/css-inline-0.25.0.tgz#57c89b231bc06bc97d9d0c88782fb3fb5b6ac218"
-  integrity sha512-4LFtREAyWVnDGvxVZOYROertPXrufJMQOuHvl2Tg9ta5WVANR7RXqP9oaxHybHkyiBL2Sb4F79QhNVMICMR/zQ==
+"@css-inline/css-inline@^0.26.0":
+  version "0.26.0"
+  resolved "https://registry.yarnpkg.com/@css-inline/css-inline/-/css-inline-0.26.0.tgz#a9cd8099c2f1692e707ffc508d22140758ac11f3"
+  integrity sha512-lsCqx2+s4oLhpbUhWrL53rOavbe/n+qqMk92fvlq/WeE2HjR2TC6N6Qg2XZZOjbQJbBXAc8K7bqCLPfFKBRISw==
   optionalDependencies:
-    "@css-inline/css-inline-android-arm-eabi" "0.25.0"
-    "@css-inline/css-inline-android-arm64" "0.25.0"
-    "@css-inline/css-inline-darwin-arm64" "0.25.0"
-    "@css-inline/css-inline-darwin-x64" "0.25.0"
-    "@css-inline/css-inline-linux-arm-gnueabihf" "0.25.0"
-    "@css-inline/css-inline-linux-arm64-gnu" "0.25.0"
-    "@css-inline/css-inline-linux-arm64-musl" "0.25.0"
-    "@css-inline/css-inline-linux-x64-gnu" "0.25.0"
-    "@css-inline/css-inline-linux-x64-musl" "0.25.0"
-    "@css-inline/css-inline-win32-arm64-msvc" "0.25.0"
-    "@css-inline/css-inline-win32-x64-msvc" "0.25.0"
+    "@css-inline/css-inline-android-arm-eabi" "0.26.0"
+    "@css-inline/css-inline-android-arm64" "0.26.0"
+    "@css-inline/css-inline-darwin-arm64" "0.26.0"
+    "@css-inline/css-inline-darwin-x64" "0.26.0"
+    "@css-inline/css-inline-linux-arm-gnueabihf" "0.26.0"
+    "@css-inline/css-inline-linux-arm64-gnu" "0.26.0"
+    "@css-inline/css-inline-linux-arm64-musl" "0.26.0"
+    "@css-inline/css-inline-linux-x64-gnu" "0.26.0"
+    "@css-inline/css-inline-linux-x64-musl" "0.26.0"
+    "@css-inline/css-inline-win32-arm64-msvc" "0.26.0"
+    "@css-inline/css-inline-win32-x64-msvc" "0.26.0"
 
 "@csstools/color-helpers@^6.1.2":
   version "6.1.2"
