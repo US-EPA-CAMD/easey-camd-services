@@ -1,4 +1,5 @@
 import { LoggerOptions } from 'typeorm';
+import { TypeOrmLogger } from '@us-epa-camd/easey-common/logger';
 
 require('dotenv').config();
 import { TlsOptions } from 'tls';
@@ -76,6 +77,7 @@ export class TypeOrmConfigService implements TypeOrmOptionsFactory {
           maxUses: this.configService.get<number>('app.maxUsesBeforeRecreatingConnection'),
         },
         logging: sqlLogging,
+        logger: new TypeOrmLogger(sqlLogging),
         maxQueryExecutionTime: this.configService.get<number>('app.maxQueryExecutionTime'),
       };
     }
@@ -102,6 +104,7 @@ export class TypeOrmConfigService implements TypeOrmOptionsFactory {
         maxUses: this.configService.get<number>('app.maxUsesBeforeRecreatingConnection'), //Recreate connections after n uses
       },
       logging: sqlLogging,
+      logger: new TypeOrmLogger(sqlLogging),
       // Logs queries exceeding this limit (does not terminate, 'statement_timeout' terminates them).
       maxQueryExecutionTime: this.configService.get<number>('app.maxQueryExecutionTime'),
 
