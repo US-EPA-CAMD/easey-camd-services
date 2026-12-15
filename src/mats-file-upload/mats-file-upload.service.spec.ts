@@ -7,6 +7,8 @@ import { ConfigService } from '@nestjs/config';
 import { MonitorPlan } from '../entities/monitor-plan.entity';
 import { TestTypeCode } from '../entities/test-type-code.entity';
 import { Plant } from '../entities/plant.entity';
+import { MatsDataSubmission } from '../entities/mats-data-submission.entity';
+import { ClientConfig } from '../entities/client-config.entity';
 import { DocumentService } from '../submission/document.service';
 import { RecipientListService } from '../submission/recipient-list.service';
 import { MailService } from '../mail/mail.service';
@@ -180,6 +182,107 @@ describe('MatsFileUploadService', () => {
 
     await service.importFile(file, '', '', '', '', '');
     expect(mockSave).toHaveBeenCalled();
+  });
+
+  describe('MATS submission confirmation', () => {
+    beforeEach(() => {
+      jest.useFakeTimers().setSystemTime(new Date(2026, 10, 30, 12));
+    });
+
+    afterEach(() => {
+      jest.useRealTimers();
+    });
+
+    it.each([
+      {
+        description: 'a new unit submission',
+        primaryLocation: '1A',
+        originalSubId: null,
+      },
+      {
+        description: 'a stack resubmission',
+        primaryLocation: 'CS1',
+        originalSubId: 123,
+      },
+    ])(
+      'Should use saved submission details and configured recipients for $description',
+      async ({ primaryLocation, originalSubId }) => {
+        const submission = Object.assign(new MatsDataSubmission(), {
+          facId: 1,
+          monLocId: 'loc-1',
+          userId: 'test-user',
+          userEmail: 'submitter@example.com',
+          addTime: new Date(2026, 9, 28, 11, 40),
+          originalSubId,
+        });
+        const facility = Object.assign(new Plant(), {
+          orisCode: 667,
+          facilityName: 'Example Facility',
+          state: 'FL',
+        });
+        const clientConfig = Object.assign(new ClientConfig(), {
+          supportEmail: ' ecmps-beta@camdsupport.com ',
+        });
+
+        jest.spyOn(entityManager, 'findOne').mockResolvedValue(facility);
+        jest
+          .spyOn(service, 'getMatsSubmissionWithLocation')
+          .mockResolvedValue({ primary_location: primaryLocation });
+        jest
+          .spyOn(service['configService'], 'get')
+          .mockImplementation((key: string) => {
+            if (key === 'app.recipientsListApiEnabled') return true;
+            if (key === 'app.defaultFromEmail') return 'ecmps@example.com';
+            return undefined;
+          });
+        jest
+          .spyOn(service['recipientListService'], 'getEmailRecipients')
+          .mockResolvedValue(
+            'analyst@example.com, SUBMITTER@example.com, analyst@example.com',
+          );
+        jest
+          .spyOn(service['clientConfigService'], 'getECMPSClientConfig')
+          .mockResolvedValue(clientConfig);
+        const sendTemplateEmail = jest.spyOn(
+          service['mailService'],
+          'sendTemplateEmail',
+        );
+
+        await service.sendMatsSubmissionConfirmation(submission);
+
+        expect(service.getMatsSubmissionWithLocation).toHaveBeenCalledWith(
+          submission.monLocId,
+        );
+        expect(
+          service['recipientListService'].getEmailRecipients,
+        ).toHaveBeenCalledWith(
+          'test-user',
+          'PDF',
+          true,
+          'SUBMISSIONCONFIRMATION',
+          '1',
+        );
+        expect(sendTemplateEmail).toHaveBeenCalledTimes(2);
+        expect(
+          sendTemplateEmail.mock.calls.map(([options]) => options.to),
+        ).toEqual(['submitter@example.com', 'analyst@example.com']);
+        for (const [options] of sendTemplateEmail.mock.calls) {
+          expect(options).toMatchObject({
+            from: 'ecmps@example.com',
+            subject: `MATS Data Submission Feedback for ORIS Code 667 Location ${primaryLocation}`,
+            context: {
+              PLANT_NAME: 'Example Facility',
+              PLANT_STATE: 'FL',
+              ORIS_CODE: 667,
+              LOCATION_LIST: primaryLocation,
+              SUBMISSION_DATE: '10/28/2026 11:40:00',
+              supportEmail: 'ecmps-beta@camdsupport.com',
+              allToEmails: 'submitter@example.com, analyst@example.com',
+            },
+          });
+        }
+      },
+    );
   });
 
   it('Should remove the temp folder after a successful MATS submission process', async () => {

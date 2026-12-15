@@ -314,7 +314,7 @@ export class MatsFileUploadService {
     const primaryLocation = matsSubmissionWithLocation?.primary_location;
 
 
-    const subject: string = `MATS Data Submission Feedback for ORIS Code ${facility.orisCode} ${primaryLocation}`
+    const subject: string = `MATS Data Submission Feedback for ORIS Code ${facility.orisCode} Location ${primaryLocation}`;
 
     //Get the recipients list from the recipient's list API
     const recipientsListApiEnabled = this.configService.get<boolean>('app.recipientsListApiEnabled');
@@ -336,15 +336,14 @@ export class MatsFileUploadService {
       this.logger.error('Failed to get support email. Using: ' + supportEmail, configError.stack,);
     }
 
-    const now = new Date();
-    const currentDate = format(now, 'MM/dd/yyyy HH:mm:ss');
-
-
     submissionEmailParamsDto.templateContext['PLANT_NAME'] = facility.facilityName;
     submissionEmailParamsDto.templateContext['PLANT_STATE'] = facility.state;
     submissionEmailParamsDto.templateContext['ORIS_CODE'] = facility.orisCode;
     submissionEmailParamsDto.templateContext['LOCATION_LIST'] = primaryLocation;
-    submissionEmailParamsDto.templateContext['SUBMISSION_DATE'] = currentDate; //submission.completedTime will after email send
+    submissionEmailParamsDto.templateContext['SUBMISSION_DATE'] = format(
+      submission.addTime,
+      'MM/dd/yyyy HH:mm:ss',
+    );
     submissionEmailParamsDto.templateContext['supportEmail'] = supportEmail;
     submissionEmailParamsDto.templateContext['allToEmails'] = allToEmails.join(', ');
 
